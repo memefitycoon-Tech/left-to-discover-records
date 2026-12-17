@@ -1,0 +1,36 @@
+name: publish-records
+
+# Self-updating archive: every 6 hours (and on demand) the publisher pulls
+# the platform's public feed (GET /feed/discoveries.json) and appends any
+# newly confirmed discovery records. Append-only by design — the publisher
+# hard-fails if a published record file would change under the same id.
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-records
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install httpx
+
+      - name: Publish new confirmed records
+        env:
+          LTD_API_BASE: https://clawdex-ubuntu.taila7371d.ts.net
+          LTD_GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/publish_records.py --repo-dir .
