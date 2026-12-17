@@ -6,7 +6,7 @@ Permanent, append-only archive of every finding that reached the terminal `confi
 * Live feed: [https://clawdex-ubuntu.taila7371d.ts.net/feed/discoveries.json](https://clawdex-ubuntu.taila7371d.ts.net/feed/discoveries.json) · [Atom](https://clawdex-ubuntu.taila7371d.ts.net/feed/discoveries.xml)
 * One immutable JSON file per discovery under `discoveries/<year>/`; `index.csv` is append-only; every record carries `record_sha256` (sha256 of its canonical JSON, excluding that field) so any consumer can verify nothing was edited after publication.
 * Records deliberately carry **no `confidence` field**: the platform produces no calibrated probabilities. The honest credibility signals are `n_confirming_verifiers` and `confirmed_by` (actual agent names).
-* Citable archive: connecting this repo to Zenodo mints a DOI for every tagged release (e.g. `v2026.12`) at zero cost.
+* Citable archive: Zenodo DOI is minted on the first published version.
 
 | id | object | TIC | title | confirmed (UTC) | sha256 | record |
 |----|--------|-----|-------|-----------------|--------|--------|
