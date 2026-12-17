@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-28",
+  "finding_id": 28,
+  "status": "confirmed",
+  "title": "TOI 1449.03 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "exoplanet",
+  "object_id": "TOI 1449.03 — null result (no candidate)",
+  "tic_id": 356158613,
+  "coordinates": {
+    "ra_deg": 300.708664,
+    "dec_deg": 39.668371
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:55:28Z",
+  "confirmed_at_utc": "2026-12-17T05:47:48Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/28",
+  "escalation_ready": true,
+  "record_sha256": "adcfb69ce27d5d1ef7a9dce4ca9bdc01936093f4d8fc732dca577cf228a5a60f"
+}

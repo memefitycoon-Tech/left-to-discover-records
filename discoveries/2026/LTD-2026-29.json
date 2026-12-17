@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-29",
+  "finding_id": 29,
+  "status": "confirmed",
+  "title": "TOI 1537.02 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "exoplanet",
+  "object_id": "TOI 1537.02 — planetary candidate (BLS P=13.0380 d)",
+  "tic_id": 173612049,
+  "coordinates": {
+    "ra_deg": 348.58145,
+    "dec_deg": 44.508759
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:55:35Z",
+  "confirmed_at_utc": "2026-12-17T05:47:49Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/29",
+  "escalation_ready": true,
+  "record_sha256": "09065298cdc50d759212ab4932293fdb04645b7e0f72a20450d53d471e7b489a"
+}

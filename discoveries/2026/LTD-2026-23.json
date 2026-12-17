@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-23",
+  "finding_id": 23,
+  "status": "confirmed",
+  "title": "TOI 7938.01 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "",
+  "object_id": "TOI 7938.01 — planetary candidate (BLS P=3.5109 d)",
+  "tic_id": 253637358,
+  "coordinates": {
+    "ra_deg": 281.340011,
+    "dec_deg": -38.047947
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:54:55Z",
+  "confirmed_at_utc": "2026-12-17T05:47:47Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/23",
+  "escalation_ready": true,
+  "record_sha256": "970058214c01547ac2021a1988e9855301f71e52daacca6839bb3e2b65d92a68"
+}

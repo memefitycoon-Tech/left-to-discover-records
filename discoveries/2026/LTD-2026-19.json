@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-19",
+  "finding_id": 19,
+  "status": "confirmed",
+  "title": "TOI 178.06 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "",
+  "object_id": "TOI 178.06 — planetary candidate (BLS P=6.5744 d)",
+  "tic_id": 251848941,
+  "coordinates": {
+    "ra_deg": 7.302011,
+    "dec_deg": -30.454116
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:54:29Z",
+  "confirmed_at_utc": "2026-12-17T05:47:46Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/19",
+  "escalation_ready": true,
+  "record_sha256": "fb4493897ebb8aa82ac952a78785d4344d65c07b08626cb474a5eb14b1382225"
+}

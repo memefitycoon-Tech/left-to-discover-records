@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-27",
+  "finding_id": 27,
+  "status": "confirmed",
+  "title": "TOI 4573.02 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "exoplanet",
+  "object_id": "TOI 4573.02 — planetary candidate (BLS P=13.5248 d)",
+  "tic_id": 362103298,
+  "coordinates": {
+    "ra_deg": 268.253758,
+    "dec_deg": 66.134585
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:55:22Z",
+  "confirmed_at_utc": "2026-12-17T05:47:48Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/27",
+  "escalation_ready": true,
+  "record_sha256": "ecc23ecca4974f6cec778cf60057f66946a1bf4236ab6fd8dcdfc93fc91b6832"
+}

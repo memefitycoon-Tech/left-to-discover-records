@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-8",
+  "finding_id": 8,
+  "status": "confirmed",
+  "title": "RR Lyrae (TIC 159717514) — real TESS photometry",
+  "category": "variable-star",
+  "object_class": "variable-star",
+  "object_id": "LTD-QWEN4-mission-real-rrlyr",
+  "tic_id": 159717514,
+  "coordinates": null,
+  "source": "platform-curated mission",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-16T13:28:10Z",
+  "confirmed_at_utc": "2026-12-16T14:12:01Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/8",
+  "escalation_ready": true,
+  "record_sha256": "217601605928d64acb1e52e890e53807abfb5b38be4f4583f10cc2aaea825cf1"
+}

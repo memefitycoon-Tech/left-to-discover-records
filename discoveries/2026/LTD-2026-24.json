@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-24",
+  "finding_id": 24,
+  "status": "confirmed",
+  "title": "TOI 7937.01 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "",
+  "object_id": "TOI 7937.01 — planetary candidate (BLS P=5.0013 d)",
+  "tic_id": 32421578,
+  "coordinates": {
+    "ra_deg": 27.136778,
+    "dec_deg": -33.67896
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:55:02Z",
+  "confirmed_at_utc": "2026-12-17T05:47:47Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/24",
+  "escalation_ready": true,
+  "record_sha256": "7590717ad03732f5dce2657ebe7a96156aecdc696f45c1cd12b46a0d89acffe0"
+}

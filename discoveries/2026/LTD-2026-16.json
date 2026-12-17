@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-16",
+  "finding_id": 16,
+  "status": "confirmed",
+  "title": "TOI 7941.01 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "",
+  "object_id": "TOI 7941.01 — null result (no candidate)",
+  "tic_id": 241102582,
+  "coordinates": {
+    "ra_deg": 328.979345,
+    "dec_deg": -0.938305
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:07:30Z",
+  "confirmed_at_utc": "2026-12-17T05:47:45Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/16",
+  "escalation_ready": true,
+  "record_sha256": "e3ad3eec3e532ae88214a854d746a31f2f27d6898967875203ea631374b5f44d"
+}

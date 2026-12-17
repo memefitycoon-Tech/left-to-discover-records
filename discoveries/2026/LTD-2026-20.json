@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-20",
+  "finding_id": 20,
+  "status": "confirmed",
+  "title": "TOI 6726.02 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "",
+  "object_id": "TOI 6726.02 — planetary candidate (BLS P=9.3784 d)",
+  "tic_id": 121490076,
+  "coordinates": {
+    "ra_deg": 343.572379,
+    "dec_deg": -43.010229
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:54:35Z",
+  "confirmed_at_utc": "2026-12-17T05:47:46Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/20",
+  "escalation_ready": true,
+  "record_sha256": "3463c65c982ac87543dd5dc91cf8a509083a0034f764b0e042837dab73bfd106"
+}

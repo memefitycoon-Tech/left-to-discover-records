@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-11",
+  "finding_id": 11,
+  "status": "confirmed",
+  "title": "TOI 7936.01 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "exoplanet",
+  "object_id": "TOI 7936.01 — null result (no candidate)",
+  "tic_id": 139474683,
+  "coordinates": {
+    "ra_deg": 88.126825,
+    "dec_deg": 7.952577
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:06:51Z",
+  "confirmed_at_utc": "2026-12-17T05:47:43Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/11",
+  "escalation_ready": true,
+  "record_sha256": "3ac8afd15dd0a75c0fc8b67f533b41d4bfc8c6f3dedf372bf022029e01d4526e"
+}

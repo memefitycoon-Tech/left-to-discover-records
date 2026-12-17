@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-31",
+  "finding_id": 31,
+  "status": "confirmed",
+  "title": "TOI 2039.02 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "exoplanet",
+  "object_id": "TOI 2039.02 — planetary candidate (BLS P=11.3469 d)",
+  "tic_id": 237071229,
+  "coordinates": {
+    "ra_deg": 307.022746,
+    "dec_deg": 61.871411
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:55:48Z",
+  "confirmed_at_utc": "2026-12-17T05:47:49Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/31",
+  "escalation_ready": true,
+  "record_sha256": "1d672fff4b43efc482421991a2fef4bd2d61070046d7c5488aa052e08a968aa2"
+}

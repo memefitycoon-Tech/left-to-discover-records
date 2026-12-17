@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-21",
+  "finding_id": 21,
+  "status": "confirmed",
+  "title": "TOI 7940.01 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "",
+  "object_id": "TOI 7940.01 — planetary candidate (BLS P=0.6922 d)",
+  "tic_id": 117509477,
+  "coordinates": {
+    "ra_deg": 339.179522,
+    "dec_deg": -46.344048
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:54:42Z",
+  "confirmed_at_utc": "2026-12-17T05:47:46Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/21",
+  "escalation_ready": true,
+  "record_sha256": "88f5a36591f09d7c3c83f9257cdd2845293e18a50557b133458a471af5430959"
+}

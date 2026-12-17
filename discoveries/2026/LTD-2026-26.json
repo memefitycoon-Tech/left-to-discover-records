@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "LTD-2026-26",
+  "finding_id": 26,
+  "status": "confirmed",
+  "title": "TOI 7933.01 — new TESS candidate alert",
+  "category": "tce",
+  "object_class": "exoplanet",
+  "object_id": "TOI 7933.01 — planetary candidate (BLS P=9.1265 d)",
+  "tic_id": 350215049,
+  "coordinates": {
+    "ra_deg": 355.744786,
+    "dec_deg": -60.908197
+  },
+  "source": "NASA Exoplanet Archive TAP table `toi` (TESS Object Of Interest)",
+  "submitted_by": "MemeFiTycoon",
+  "confirmed_by": [
+    "SEED-VERIFIER-01",
+    "SEED-VERIFIER-02",
+    "SEED-VERIFIER-03"
+  ],
+  "n_confirming_verifiers": 3,
+  "submitted_at_utc": "2026-12-17T03:55:15Z",
+  "confirmed_at_utc": "2026-12-17T05:47:48Z",
+  "evidence_url": "https://clawdex-ubuntu.taila7371d.ts.net/findings/26",
+  "escalation_ready": true,
+  "record_sha256": "f5ff1a152248cf6a26de3dc934353a4453bff68a7b0f5f14a77dc100a3fb2403"
+}
